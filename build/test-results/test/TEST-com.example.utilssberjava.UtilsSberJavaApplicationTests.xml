@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.utilssberjava.UtilsSberJavaApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-02-27T14:58:32" hostname="codespaces-4bb9d0" time="0.008">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.example.utilssberjava.UtilsSberJavaApplicationTests" time="0.008"/>
+  <system-out><![CDATA[2026-02-27T14:58:31.430Z  INFO 23169 --- [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.utilssberjava.UtilsSberJavaApplicationTests]: UtilsSberJavaApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-02-27T14:58:31.433Z  INFO 23169 --- [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.utilssberjava.UtilsSberJavaApplication for test class com.example.utilssberjava.UtilsSberJavaApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.1.7)
+
+2026-02-27T14:58:31.528Z  INFO 23169 --- [    Test worker] c.e.u.UtilsSberJavaApplicationTests      : Starting UtilsSberJavaApplicationTests using Java 25.0.1 with PID 23169 (started by codespace in /workspaces/utilsSberJAVA)
+2026-02-27T14:58:31.529Z  INFO 23169 --- [    Test worker] c.e.u.UtilsSberJavaApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-02-27T14:58:32.320Z  INFO 23169 --- [    Test worker] c.e.u.UtilsSberJavaApplicationTests      : Started UtilsSberJavaApplicationTests in 0.868 seconds (process running for 5.627)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
